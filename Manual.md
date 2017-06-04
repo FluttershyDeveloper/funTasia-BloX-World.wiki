@@ -1,0 +1,1 @@
+This is the manual for 'funTasia BloX World'. funTasia is a subgame for the [minetest](http://www.minetest.net/) game engine.
