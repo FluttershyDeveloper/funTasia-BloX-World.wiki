@@ -1,3 +1,5 @@
 # Modules
-## Module [funtasia](funtasia)
-## Module [emojiblox](emojiblox)
+## Module 'funtasia'
+[funtasia](funtasia)
+## Module 'emojiblox'
+[emojiblox](emojiblox)
