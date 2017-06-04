@@ -1,0 +1,1 @@
+This is a subgame for minetest.
